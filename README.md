@@ -256,4 +256,4 @@ appState.execute("清空购物车")           // AI 可操作
 
 ## License
 
-MIT
+[MITNC-1.1](LICENSE)
