@@ -7,6 +7,8 @@
 
 # Singularity
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 > **⚠️ 项目状态：开发暂停**
 >
 > 本项目在完成核心实现后经过冷静评估，决定暂停开发。详见[项目评估与暂停说明](#项目评估与暂停说明)。
